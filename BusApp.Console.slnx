@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Элементы решения/">
+    <File Path="global.json" />
+  </Folder>
+  <Project Path="BusApp.Console/BusApp.Console.csproj" />
+  <Project Path="BusApp.Infrastructure/BusApp.Infrastructure.csproj" />
+  <Project Path="BusApp.Nosql/BusApp.Nosql.csproj" />
+</Solution>
